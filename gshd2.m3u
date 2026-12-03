@@ -1,4 +1,4 @@
-EXTM3U
+#EXTM3U
 
 #EXTINF:-1 tvg-logo="https://resmim.net/cdn/2026/11/10/H33d28.png" group-title="Spor Vavoo", BEIN 1 FEED (720P)
 https://aktif-alpha.vercel.app/play/bein1feed720p
